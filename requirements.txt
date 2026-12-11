@@ -1,0 +1,20 @@
+# Core training / evaluation
+# Tested with Python 3.10 + PyTorch 1.13.1 + torchvision 0.14.1 (CUDA 11.7).
+# NOTE: augmentations/auto_augment/functional_tensor.py imports
+# `torch.jit.annotations.BroadcastingList2`, which was removed in PyTorch 2.x.
+# If you must use PyTorch 2.x, replace that import with `from typing import List`
+# and change the three annotations to `List[int]`.
+torch==1.13.1
+torchvision==0.14.1
+numpy
+Pillow
+tqdm
+einops
+
+# Analysis / plotting scripts (calibration_gain_analysis.py, efficiency_stats.py,
+# measure_memory.py, plot_*.py, figures/*.py)
+matplotlib
+thop
+
+# Optional: used by a few analysis helpers
+scipy

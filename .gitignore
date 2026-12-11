@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Datasets: keep split index files, ignore raw images / weights
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.png
+data/cifar100/
+data/cub200/
+data/mini_imagenet/
+*.pth
+*.pt
+*.ckpt
+checkpoint/
+save_checkpoints/
+
+# Logs & generated results
+*.log
+results.txt
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local drafts / private notes (not part of the released code)
+*.bak
+*.tex
+*.otf
+
+# WorkBuddy / local AI tooling (private session & memory notes)
+.workbuddy/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+
+# Experiment outputs & generated artifacts
+output*/
+debug/
+experiments_data/
+figures/
+runs/
+wandb/
+tensorboard/
+events.out.tfevents.*
+
+# Temporary files
+*.tmp
+*.temp
+*~
